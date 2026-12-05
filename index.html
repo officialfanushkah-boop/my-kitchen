@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MILLO'S HOBBY</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+  <nav class="navbar">
+    <h2 class="logo">My<span>Cooking</span>Diary.</h2>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a><a href="#about">About</a>
+      <a href="#recipes">Recipes</a><a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="subtitle">WELCOME TO MY KITCHEN</p>
+    <h1>Cooking is an art.<br><span>Food is love.</span></h1>
+    <p>Discover homemade Kenyan meals, explore new flavours and enjoy the beautiful journey of cooking.</p>
+    <a href="#recipes" class="btn">Explore My Dishes →</a>
+  </div>
+</section>
+
+<section class="about section" id="about">
+  <div class="about-image">
+    <img src="images/ugali-sukuma-wiki.jpeg" alt="Ugali served with sukuma wiki">
+  </div>
+  <div class="about-content">
+    <p class="subtitle">MY STORY</p>
+    <h2>A Little Passion, A Lot of Flavour</h2>
+    <p>Welcome to my cooking diary! Cooking is more than preparing meals. It is a hobby that lets me express creativity, discover ingredients and bring happiness to people through food.</p>
+    <p>Here, I share some of my favourite homemade meals, cooking experiences and delicious discoveries.</p>
+    <a href="#recipes" class="btn">Discover My Dishes</a>
+  </div>
+</section>
+
+<section class="recipes section" id="recipes">
+  <div class="section-heading">
+    <p class="subtitle">MADE WITH LOVE</p>
+    <h2>My Favourite Dishes</h2>
+    <p>Homemade food, great memories and wonderful flavours.</p>
+  </div>
+  <div class="search-box">
+    <input type="search" id="searchInput" placeholder="Search my dishes..." aria-label="Search dishes">
+  </div>
+  <div class="categories">
+    <button class="category active" data-category="All">All</button>
+    <button class="category" data-category="Lunch">Lunch</button>
+    <button class="category" data-category="Dinner">Dinner</button>
+  </div>
+
+  <div class="recipe-grid" id="recipeGrid">
+    <article class="recipe-card" data-category="Lunch">
+      <img src="images/ugali-sukuma-wiki.jpeg" alt="Ugali and sukuma wiki">
+      <div class="recipe-info">
+        <span>KENYAN FAVOURITE · LUNCH</span>
+        <h3>Ugali & Sukuma Wiki</h3>
+        <p>A comforting Kenyan classic with tasty, seasoned greens.</p>
+        <button class="recipe-btn" data-recipe="ugali">View Recipe →</button>
+      </div>
+    </article>
+
+    <article class="recipe-card" data-category="Lunch">
+      <img src="images/pilau-egg-kachumbari.jpeg" alt="Pilau with fried egg and kachumbari">
+      <div class="recipe-info">
+        <span>FLAVOURFUL · LUNCH</span>
+        <h3>Pilau, Egg & Kachumbari</h3>
+        <p>Spiced rice served with a fried egg and fresh tomato salad.</p>
+        <button class="recipe-btn" data-recipe="pilau">View Recipe →</button>
+      </div>
+    </article>
+
+    <article class="recipe-card" data-category="Dinner">
+      <img src="images/rice-beef-avocado.jpeg" alt="Rice with beef, avocado and juice">
+      <div class="recipe-info">
+        <span>HOMEMADE · DINNER</span>
+        <h3>Rice, Beef & Avocado</h3>
+        <p>A hearty plate of rice, savoury beef and creamy avocado.</p>
+        <button class="recipe-btn" data-recipe="beef">View Recipe →</button>
+      </div>
+    </article>
+  </div>
+  <p id="noResults" class="no-results" hidden>No dishes found. Try another search!</p>
+</section>
+
+<section class="quote-section">
+  <h2>“People who love to eat are always the best people.”</h2>
+  <p>— Julia Child</p>
+</section>
+
+<section class="contact section" id="contact">
+  <div class="section-heading">
+    <p class="subtitle">LET'S CONNECT</p>
+    <h2>Get In Touch</h2>
+    <p>Have a recipe idea or cooking tip? I'd love to hear from you.</p>
+  </div>
+  <form id="contactForm">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="email" id="email" placeholder="Your Email" required>
+    <textarea id="message" placeholder="Write your message..." required></textarea>
+    <button type="submit" class="btn">Send Message</button>
+  </form>
+  <p id="formMessage" role="status"></p>
+</section>
+
+<footer>
+  <h2>MILLO'S HOBBY.</h2>
+  <p>Made with ❤️ and a passion for cooking.</p>
+  <p>© 2026 MILLO'S HOBBY. All Rights Reserved.</p>
+</footer>
+
+<div id="recipeModal" class="modal" aria-hidden="true">
+  <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close-modal" id="closeModal" aria-label="Close recipe">×</button>
+    <h2 id="modalTitle"></h2>
+    <h3>Ingredients</h3>
+    <ul id="modalIngredients"></ul>
+    <h3>Preparation</h3>
+    <p id="modalInstructions"></p>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
